@@ -1,0 +1,17 @@
+{
+  "name": "d365-ui-tests",
+  "version": "1.0.0",
+  "description": "Playwright UI tests for D365 CE — critical paths only",
+  "scripts": {
+    "auth:setup": "npx playwright test auth/setup.ts",
+    "test:smoke": "npx playwright test --grep @smoke",
+    "test:p1": "npx playwright test --grep @P1",
+    "test:all": "npx playwright test",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0",
+    "dotenv": "^16.0.0",
+    "typescript": "^5.0.0"
+  }
+}

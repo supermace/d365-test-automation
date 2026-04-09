@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>Bofor.D365.UnitTests</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- FakeXrmEasy: RPL_1_5 licence required for commercial/client work -->
+    <PackageReference Include="FakeXrmEasy.Core"    Version="3.*" />
+    <PackageReference Include="FakeXrmEasy.Plugins" Version="3.*" />
+    <PackageReference Include="Microsoft.CrmSdk.CoreAssemblies" Version="9.*" />
+    <PackageReference Include="xunit"                           Version="2.*" />
+    <PackageReference Include="xunit.runner.visualstudio"       Version="2.*" />
+    <PackageReference Include="FluentAssertions"                Version="6.*" />
+    <PackageReference Include="Moq"                             Version="4.*" />
+    <PackageReference Include="coverlet.collector"              Version="6.*" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk"          Version="17.*" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,28 @@
+testSuite:
+  testSuiteName: D365CriticalPathSuite
+  testSuiteDescription: Critical path tests for Custom Pages embedded in D365 CE
+  persona: TestUser
+  appLogicalName: bfr_appointmentbooking  # Replace with your actual Custom Page logical name
+
+  testCases:
+    - testCaseName: Book Appointment Successfully
+      testSteps: |
+        = Screenshot();
+        = Select(DatePicker);
+        = SetProperty(DatePicker.SelectedDate, Date(2026, 4, 15));
+        = Select(TimeDropdown);
+        = SetProperty(TimeDropdown.Selected, {Value: "10:00"});
+        = Select(ConfirmButton);
+        = Assert(SuccessMessage.Visible = true, "Success message should be visible after booking");
+
+    - testCaseName: Booking Without Date Shows Error
+      testSteps: |
+        = Screenshot();
+        = Select(ConfirmButton);
+        = Assert(ValidationMessage.Visible = true, "Validation message should appear when date is missing");
+
+environmentVariables:
+  - name: TestUser
+    value: d365uitest@yourtenant.onmicrosoft.com
+  - name: TestUserPassword
+    value: ${{ secrets.TEST_USER_PASSWORD }}

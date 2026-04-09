@@ -1,0 +1,35 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+*.trx
+coverage.cobertura.xml
+
+# Node / Playwright
+node_modules/
+d365-ui-tests/playwright-report/
+d365-ui-tests/test-results/
+d365-ui-tests/auth/state.json    # NEVER commit auth state — contains session tokens
+
+# Environment / Secrets — NEVER commit these
+.env
+.env.*
+!.env.example
+appsettings.*.json
+!appsettings.example.json
+
+# Python / Robot Framework
+__pycache__/
+*.pyc
+robot-tests/output/
+robot-tests/log.html
+robot-tests/report.html
+robot-tests/output.xml
+
+# IDEs
+.idea/
+.vscode/
+*.DS_Store
