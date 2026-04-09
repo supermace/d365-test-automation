@@ -1,7 +1,7 @@
 # D365 CE & Azure Integration — Test Automation Framework
 
 > **Prepared by:** Bofor  
-> **Reference customer:** Terveystalo  
+> **Reference customer:** To be defined  
 > **Version:** 2.0 | April 2026
 
 A production-ready test automation framework for **Microsoft Dynamics 365 Customer Engagement (D365 CE)** and connected Azure integration components. Designed for integration into Azure DevOps CI/CD pipelines.
@@ -117,7 +117,7 @@ npx playwright test --grep @smoke
 
 ## ⚠️ GDPR & Healthcare Data
 
-This framework is designed for use with **Terveystalo** and other healthcare customers. All test data must be **synthetic**. Real patient data (names, henkilötunnus, diagnoses) must **never** appear in:
+This framework is designed for use with **TO BE DEFINED** and other healthcare customers. All test data must be **synthetic**. Real patient data (names, henkilötunnus, diagnoses) must **never** appear in:
 - Test scripts or data files
 - Pipeline logs or artefacts
 - Test result reports
